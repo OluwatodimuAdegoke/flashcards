@@ -1,10 +1,10 @@
-# Web Development Project 2 - _Name of App Here_
+# Web Development Project 2 - Guess That Footballer
 
-Submitted by: **Your Name Here**
+Submitted by: Oluwatodimu Adegoke
 
-This web app: **insert description**
+This web app: This is a web application that shows flashcards for different football players
 
-Time spent: **X** hours spent in total
+Time spent: 1 hour spent in total
 
 ## Required Features
 
