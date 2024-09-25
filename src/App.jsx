@@ -20,9 +20,11 @@ const App = () => {
   const changeIndex = (val) => {
     setSide("front");
     if (val + index < 0) {
-      setIndex(cards.length - 1);
+      return;
+    } else if (val + index > cards.length - 1) {
+      return;
     } else {
-      setIndex((val + index) % (cards.length - 1));
+      setIndex(val + index);
     }
   };
   const [side, setSide] = useState("front");
