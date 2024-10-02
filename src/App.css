@@ -58,12 +58,30 @@ img {
 }
 
 .card:hover {
-  transform: scale(1.05);
+  transform: scale(1.02);
   transition: 0.5s;
   cursor: pointer;
 }
 
 .card:click {
-  transform: scale(1.1);
+  transform: scale(1.02);
   transition: 0.5s;
+}
+
+.answer {
+  display: flex;
+  flex-direction: row;
+  height: 20px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+input {
+  width: 200px;
+  height: 35px;
+  border-radius: 8px;
+  border: 1px solid black;
+  padding: 2px;
 }
